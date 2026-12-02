@@ -1,6 +1,6 @@
 # Annual Product Segment Revenue
 
-> Last updated: 2026-12-01
+> Last updated: 2026-12-02
 > Data sources: FMP (annual segments), SEC EDGAR 10-K (ORCL/MU/WDC)
 > Coverage: 5 fiscal years
 > Format: Single table per company with segments as rows, years as columns
@@ -12,20 +12,20 @@
 | Symbol | Company | FY | Top Segment | Revenue | Source |
 |--------|---------|----|--------------------|---------|--------|
 | AAPL | Apple Inc. | FY2026 | iPhone | $254.1B | FMP |
-| AMD | Advanced Micro Devices, Inc. | FY2025 | Data Center | $16.6B | FMP |
-| AMZN | Amazon.com, Inc. | FY2025 | Third-Party Seller Services | $172.2B | FMP |
-| AVGO | Broadcom Inc. | FY2025 | N/A | - | SEC |
-| DELL | Dell Technologies Inc. | FY2026 | Servers and networking | $44.2B | SEC |
-| GOOGL | Alphabet Inc. | FY2025 | Google Search & Other | $224.5B | FMP |
-| HPE | Hewlett Packard Enterprise Co. | FY2025 | N/A | - | SEC |
-| HPQ | HP Inc. | FY2025 | N/A | - | SEC |
-| META | Meta Platforms, Inc. | FY2025 | Family of Apps | $198.8B | FMP |
+| AMD | Advanced Micro Devices, Inc. | FY2026 | Data Center | $21.0B | FMP |
+| AMZN | Amazon.com, Inc. | FY2025 | North America | $460.3B | FMP |
+| AVGO | Broadcom Inc. | FY2026 | Semiconductor solutions | $48.4B | SEC |
+| DELL | Dell Technologies Inc. | FY2027 | Infrastructure Solutions Group | $115.7B | SEC |
+| GOOGL | Alphabet Inc. | FY2026 | Google Services | $280.4B | FMP |
+| HPE | Hewlett Packard Enterprise Co. | FY2026 | Networking | $11.4B | SEC |
+| HPQ | HP Inc. | FY2026 | Personal Systems | $44.1B | SEC |
+| META | Meta Platforms, Inc. | FY2026 | Family of Apps | $180.4B | FMP |
 | MSFT | Microsoft Corporation | FY2026 | Productivity and Business Processes | $139.9B | FMP |
 | MU | Micron Technology, Inc. | FY2026 | Cloud Memory | $43.1B | SEC |
-| NVDA | NVIDIA Corporation | FY2026 | Data Center | $193.7B | FMP |
+| NVDA | NVIDIA Corporation | FY2027 | Data Center | $271.8B | FMP |
 | ORCL | Oracle Corporation | FY2026 | Cloud and software | $58.5B | SEC |
 | QCOM | Qualcomm Inc. | FY2026 | N/A | - | SEC |
-| WDC | Western Digital Corporation | FY2025 | Cloud | $8.3B | SEC |
+| WDC | Western Digital Corporation | FY2026 | Cloud | $8.2B | SEC |
 
 ---
 
@@ -61,19 +61,19 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Data Center | $16.6B | $12.6B | $12.6B | $6.5B | $6.0B |
-| Client | $10.6B | $7.1B | $4.7B | $6.2B | $6.9B |
-| Gaming | $3.9B | $2.6B | $6.2B | $6.8B | $5.6B |
-| Embedded | $3.5B | $3.6B | $5.3B | $4.6B | $246M |
-| Computing and Graphics | x | x | x | x | $9.3B |
-| Enterprise, Embedded and Semi-Custom | x | x | x | x | x |
-| Client and Gaming | $14.6B | $8.5B | $9.9B | x | x |
+| Data Center | $21.0B | $16.6B | $12.6B | $12.6B | $6.5B |
+| Client | $8.9B | $10.6B | $7.1B | $4.7B | $6.2B |
+| Gaming | $2.3B | $3.9B | $2.6B | $6.2B | $6.8B |
+| Embedded | $3.0B | $3.5B | $3.6B | $5.3B | $4.6B |
+| Computing and Graphics | - | x | x | x | x |
+| Enterprise, Embedded and Semi-Custom | - | x | x | x | x |
+| Client and Gaming | - | $14.6B | $8.5B | $9.9B | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $49.2B | $34.2B | $38.7B | $24.1B | $28.1B |
-| **Total Revenue** | $34.6B | $25.8B | $23.6B | $23.6B | $16.4B |
-| **Difference** | 42.0% | 32.8% | 64.0% | 1.9% | 71.1% |
+| **Segment Sum** | $35.2B | $49.2B | $34.2B | $38.7B | $24.1B |
+| **Total Revenue** | - | $34.6B | $25.8B | $23.6B | $23.6B |
+| **Difference** | - | 42.0% | 32.8% | 64.0% | 1.9% |
 
 ### Geographic Segments
 
@@ -95,9 +95,9 @@
 
 | Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| North America | x | x | x | x | x |
-| International | x | x | x | x | x |
-| AWS | x | x | x | x | x |
+| North America | $460.3B | $414.9B | $377.3B | $340.7B | x |
+| International | $175.8B | $154.6B | $139.7B | $125.4B | x |
+| AWS | $161.4B | $122.0B | $103.0B | $88.0B | x |
 | Online Stores | x | $247.0B | $231.9B | $220.0B | $222.1B |
 | Third-Party Seller Services | $172.2B | $156.1B | $140.1B | $117.7B | $103.4B |
 | Advertising Services | $68.6B | $56.2B | $46.9B | $37.7B | $31.2B |
@@ -106,9 +106,9 @@
 | Amazon Web Services | $128.7B | $107.6B | $90.8B | $80.1B | $62.2B |
 | Other Services | $5.9B | $5.4B | $5.0B | $4.2B | $2.2B |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $447.6B | $638.0B | $574.8B | $514.0B | $469.8B |
+| **Segment Sum** | $1245.1B | $1329.5B | $1194.8B | $1068.1B | $469.8B |
 | **Total Revenue** | $716.9B | $638.0B | $574.8B | $514.0B | $469.8B |
-| **Difference** | 37.6% | ✓ | ✓ | ✓ | ✓ |
+| **Difference** | 73.7% | 108.4% | 107.9% | 107.8% | ✓ |
 
 ### Geographic Segments
 
@@ -126,14 +126,14 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Semiconductor solutions | x | x | x | x | x |
-| Infrastructure software | x | x | x | x | x |
+| Semiconductor solutions | $48.4B | $36.9B | $30.1B | $21.1B | x |
+| Infrastructure software | $22.7B | $27.0B | $21.5B | $5.8B | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | x | x | x | x | x |
-| **Total Revenue** | $63.9B | $51.6B | $35.8B | $33.2B | $27.4B |
-| **Difference** | - | - | - | - | - |
+| **Segment Sum** | $71.1B | $63.9B | $51.6B | $26.9B | x |
+| **Total Revenue** | - | $63.9B | $51.6B | $35.8B | $33.2B |
+| **Difference** | - | ✓ | ✓ | 24.9% | - |
 
 ---
 
@@ -141,17 +141,17 @@
 
 ### Product Segments
 
-| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
+| Segment | FY2027 | FY2026 | FY2025 | FY2024 | FY2023 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Infrastructure Solutions Group | - | x | x | x | x |
-| Client Solutions Group | - | x | x | x | x |
-| Servers and networking | $44.2B | $27.1B | $17.6B | $20.4B | $17.9B |
-| Storage | $16.6B | $16.5B | $16.3B | $18.0B | $16.5B |
-| Services | - | $23.1B | $24.1B | $24.1B | $23.1B |
+| Infrastructure Solutions Group | $115.7B | $54.7B | $34.4B | x | x |
+| Client Solutions Group | $42.5B | $51.0B | $36.4B | x | x |
+| Servers and networking | - | $44.2B | $27.1B | $17.6B | $20.4B |
+| Storage | - | $16.6B | $16.5B | $16.3B | $18.0B |
+| Services | - | - | $23.1B | $24.1B | $24.1B |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $60.8B | $66.7B | $58.0B | $62.4B | $57.4B |
-| **Total Revenue** | $113.5B | $102.3B | $102.3B | $102.3B | $101.2B |
-| **Difference** | 46.4% | 34.8% | 43.3% | 39.0% | 43.3% |
+| **Segment Sum** | $158.2B | $166.5B | $137.5B | $58.0B | $62.4B |
+| **Total Revenue** | - | $113.5B | $102.3B | $102.3B | $102.3B |
+| **Difference** | - | 46.7% | 34.4% | 43.3% | 39.0% |
 
 ---
 
@@ -159,19 +159,19 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Google Cloud | $58.7B | $43.2B | $33.1B | $26.3B | $19.2B |
-| Google Services | x | x | x | x | x |
-| Google Search & Other | $224.5B | $198.1B | $175.0B | $162.4B | $149.0B |
-| YouTube Ads | $40.4B | $36.1B | $31.5B | $29.2B | $28.8B |
-| Google Subscriptions | $46.2B | $40.3B | $34.7B | $29.1B | $28.0B |
-| Google Network | $29.8B | $30.4B | $31.3B | $32.8B | $31.7B |
-| Other Bets | $1.9B | $1.6B | $1.5B | $1.1B | $753M |
+| Google Cloud | - | $58.7B | $43.2B | $33.1B | $26.3B |
+| Google Services | $280.4B | $342.8B | x | x | x |
+| Google Search & Other | - | $224.5B | $198.1B | $175.0B | $162.4B |
+| YouTube Ads | - | $40.4B | $36.1B | $31.5B | $29.2B |
+| Google Subscriptions | - | $46.2B | $40.3B | $34.7B | $29.1B |
+| Google Network | - | $29.8B | $30.4B | $31.3B | $32.8B |
+| Other Bets | - | $1.9B | $1.6B | $1.5B | $1.1B |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $401.5B | $349.8B | $307.2B | $280.9B | $257.5B |
-| **Total Revenue** | $402.8B | $350.0B | $307.4B | $282.8B | $257.6B |
-| **Difference** | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Segment Sum** | $280.4B | $744.3B | $349.8B | $307.2B | $280.9B |
+| **Total Revenue** | - | $402.8B | $350.0B | $307.4B | $282.8B |
+| **Difference** | - | 84.8% | ✓ | ✓ | ✓ |
 
 ### Geographic Segments
 
@@ -188,16 +188,16 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Server | x | x | x | x | x |
-| Networking | x | x | x | x | x |
-| Hybrid Cloud | x | x | x | x | x |
-| Financial Services | x | x | x | x | x |
+| Server | - | $17.8B | x | x | x |
+| Networking | $11.4B | $6.8B | x | x | x |
+| Hybrid Cloud | - | $5.8B | x | x | x |
+| Financial Services | - | $3.5B | x | x | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | x | x | x | x | x |
-| **Total Revenue** | $34.3B | $30.1B | $29.1B | $28.5B | $29.1B |
-| **Difference** | - | - | - | - | - |
+| **Segment Sum** | $11.4B | $33.9B | x | x | x |
+| **Total Revenue** | $46.7B | $34.3B | $30.1B | $29.1B | $28.5B |
+| **Difference** | 75.6% | 1.1% | - | - | - |
 
 ---
 
@@ -205,14 +205,14 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Personal Systems | x | x | $35,684 | $44,011 | $43,332 |
-| Printing | x | x | $18,029 | $18,902 | $20,128 |
+| Personal Systems | $44.1B | $38.5B | $36.2B | $35,684 | $44,011 |
+| Printing | $16.6B | $16.8B | $17.4B | $18,029 | $18,902 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | x | x | $53,713 | $62,913 | $63,460 |
-| **Total Revenue** | $55.3B | $62.9B | $63.5B | $63.5B | $63.5B |
-| **Difference** | - | - | 100.0% | 100.0% | 100.0% |
+| **Segment Sum** | $60.7B | $55.3B | $53.6B | $53,713 | $62,913 |
+| **Total Revenue** | $60.5B | $55.3B | $62.9B | $63.5B | $63.5B |
+| **Difference** | ✓ | ✓ | 14.8% | 100.0% | 100.0% |
 
 ---
 
@@ -220,14 +220,14 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Family of Apps | $198.8B | $162.4B | $133.0B | $133.0B | $115.7B |
-| Reality Labs | $2.2B | $2.1B | $1.9B | $2.2B | $2.3B |
+| Family of Apps | $180.4B | $198.8B | $162.4B | $133.0B | $133.0B |
+| Reality Labs | $1.3B | $2.2B | $2.1B | $1.9B | $2.2B |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $201.0B | $164.5B | $134.9B | $135.2B | $117.9B |
-| **Total Revenue** | $201.0B | $164.5B | $134.9B | $117.9B | $117.9B |
-| **Difference** | ✓ | ✓ | ✓ | 14.6% | ✓ |
+| **Segment Sum** | $181.7B | $201.0B | $164.5B | $134.9B | $135.2B |
+| **Total Revenue** | - | $201.0B | $164.5B | $134.9B | $117.9B |
+| **Difference** | - | ✓ | ✓ | ✓ | 14.6% |
 
 ### Geographic Segments
 
@@ -291,17 +291,17 @@
 
 ### Product Segments
 
-| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
+| Segment | FY2027 | FY2026 | FY2025 | FY2024 | FY2023 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Data Center | $193.7B | $115.2B | $47.5B | $15.0B | $15.0B |
-| Gaming | $16.0B | $11.3B | $10.4B | $9.1B | $12.5B |
-| Professional Visualization | $3.2B | $1.9B | $1.6B | $1.5B | $2.1B |
-| Automotive | $2.3B | $1.7B | $1.1B | $903M | $566M |
-| OEM And Other | $619M | $389M | $306M | $455M | $1.2B |
+| Data Center | $271.8B | $193.7B | $115.2B | $47.5B | $15.0B |
+| Gaming | - | $16.0B | $11.3B | $10.4B | $9.1B |
+| Professional Visualization | - | $3.2B | $1.9B | $1.6B | $1.5B |
+| Automotive | - | $2.3B | $1.7B | $1.1B | $903M |
+| OEM And Other | - | $619M | $389M | $306M | $455M |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $215.9B | $130.5B | $60.9B | $27.0B | $31.3B |
-| **Total Revenue** | $215.9B | $130.5B | $60.9B | $27.0B | $26.9B |
-| **Difference** | ✓ | ✓ | ✓ | ✓ | 16.3% |
+| **Segment Sum** | $271.8B | $215.9B | $130.5B | $60.9B | $27.0B |
+| **Total Revenue** | - | $215.9B | $130.5B | $60.9B | $27.0B |
+| **Difference** | - | ✓ | ✓ | ✓ | ✓ |
 
 ### Geographic Segments
 
@@ -327,12 +327,12 @@
 | Cloud license and on-premise license | - | $4.4B | $5.1B | $5.8B | $5.9B |
 | Hardware | $3.1B | $2.9B | $3.1B | $3.3B | $3.2B |
 | Services | $5.7B | $5.2B | $5.4B | $5.6B | $3.2B |
-| Cloud | - | x | $19.8B | x | x |
-| Software | - | x | $24.7B | x | x |
+| Cloud | $38.4B | x | $19.8B | x | x |
+| Software | $24.5B | x | $24.7B | x | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $8.8B | $60.3B | $101.1B | $50.0B | $42.4B |
+| **Segment Sum** | $71.8B | $60.3B | $101.1B | $50.0B | $42.4B |
 | **Total Revenue** | $67.4B | $57.4B | $53.0B | $50.0B | $42.4B |
-| **Difference** | 86.9% | 5.1% | 90.9% | ✓ | ✓ |
+| **Difference** | 6.6% | 5.1% | 90.9% | ✓ | ✓ |
 
 ### Geographic Segments
 
@@ -365,17 +365,17 @@
 
 ### Product Segments
 
-| Segment | FY2025 | FY2024 | FY2023 | FY2022 | FY2021 |
+| Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Cloud | $8.3B | $8.3B | $5.1B | - | - |
-| Client | $556M | $577M | $691M | - | - |
-| Consumer | $623M | $688M | $811M | - | - |
-| Flash | - | $6.7B | $6.1B | $6.1B | $9.8B |
-| HDD | - | $6.3B | $6.3B | $9.0B | $8.2B |
+| Cloud | $8.2B | $8.3B | $8.3B | $5.1B | - |
+| Client | $501M | $556M | $577M | $691M | - |
+| Consumer | $516M | $623M | $688M | $811M | - |
+| Flash | - | - | $6.7B | $6.1B | $6.1B |
+| HDD | - | - | $6.3B | $6.3B | $9.0B |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $9.5B | $22.6B | $18.9B | $15.1B | $18.0B |
-| **Total Revenue** | $9.5B | $18.8B | $18.8B | $18.8B | $16.9B |
-| **Difference** | ✓ | 20.3% | ✓ | 19.6% | 6.2% |
+| **Segment Sum** | $9.2B | $9.5B | $22.6B | $18.9B | $15.1B |
+| **Total Revenue** | - | $9.5B | $18.8B | $18.8B | $18.8B |
+| **Difference** | - | ✓ | 20.3% | ✓ | 19.6% |
 
 ### Geographic Segments
 
