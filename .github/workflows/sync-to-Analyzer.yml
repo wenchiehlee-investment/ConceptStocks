@@ -36,7 +36,7 @@ jobs:
 
       - name: Sync up to Python-Actions.GoodInfo.Analyzer
         continue-on-error: true  # don't block the downstream syncs below
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_ZHONGZHENG782_INVESTMENT }}
           CONFIG_PATH: .github/sync-to-Analyzer.yml
@@ -46,7 +46,7 @@ jobs:
 
       - name: Sync up to InvestorEvents
         if: env.SYNC_PAT_INVESTMENT != ''
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_INVESTMENT }}
           CONFIG_PATH: .github/sync-InvestorEvents.yml
@@ -56,7 +56,7 @@ jobs:
 
       - name: Sync up to InvestorConference
         if: env.SYNC_PAT_MONEY != ''
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_MONEY }}
           CONFIG_PATH: .github/sync-to-InvestorConference.yml
@@ -68,7 +68,7 @@ jobs:
         id: sync_biztrends
         continue-on-error: true  # retried below on failure (e.g. biztrends.TW ref-lock race)
         if: env.SYNC_PAT_MONEY != ''
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_MONEY }}
           CONFIG_PATH: .github/sync-to-biztrends.yml
@@ -82,7 +82,7 @@ jobs:
 
       - name: Sync up to biztrends.TW (retry)
         if: steps.sync_biztrends.outcome == 'failure'
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ env.SYNC_PAT_MONEY }}
           CONFIG_PATH: .github/sync-to-biztrends.yml
@@ -91,7 +91,7 @@ jobs:
           SKIP_PR: true
 
       - name: Sync up to Yahoo.Finance
-        uses: BetaHuhn/repo-file-sync-action@v1
+        uses: wenchiehlee/repo-file-sync-action@v1
         with:
           GH_PAT: ${{ secrets.REPO_FILE_SYNC_ZHONGZHENG782_INVESTMENT }}  # Yahoo.Finance lives in ZhongZheng782
           CONFIG_PATH: .github/sync-to-YahooFinance.yml
