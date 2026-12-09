@@ -1,6 +1,6 @@
 # Quarterly Product Segment Revenue
 
-> Last updated: 2026-12-08
+> Last updated: 2026-12-09
 > Data source: SEC EDGAR 10-Q/10-K filings
 > Format: Columns show YYQn (e.g., 26Q1 = FY2026 Q1)
 > Legend: `-` = not yet released, `x` = released but not available
@@ -87,8 +87,8 @@
 | Services | - | - | - | - | - | x | x | x | x | x | x | x |
 |---------|------|------|------|------|------|------|------|------|------|------|------|------|
 | **Segment Sum** | - | $67.8B | $46.8B | $43.6B | $27.0B | $26.6B | $29.3B | $22.8B | $23.3B | $23.5B | $24.0B | x |
-| **Total Revenue** | - | - | $47.0B | $43.8B | $54.9B | $27.0B | $29.8B | $23.4B | $27.0B | $24.4B | $25.0B | $22.2B |
-| **Difference** | - | - | ✓ | ✓ | 51% | 1% | 2% | 2% | 14% | 4% | 4% | - |
+| **Total Revenue** | - | $54.9B | $47.0B | $43.8B | $54.9B | $27.0B | $29.8B | $23.4B | $27.0B | $24.4B | $25.0B | $22.2B |
+| **Difference** | - | 23% | ✓ | ✓ | 51% | 1% | 2% | 2% | 14% | 4% | 4% | - |
 
 ---
 
