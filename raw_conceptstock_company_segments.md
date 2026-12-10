@@ -1,6 +1,6 @@
 # Annual Product Segment Revenue
 
-> Last updated: 2026-12-09
+> Last updated: 2026-12-10
 > Data sources: FMP (annual segments), SEC EDGAR 10-K (ORCL/MU/WDC)
 > Coverage: 5 fiscal years
 > Format: Single table per company with segments as rows, years as columns
@@ -132,8 +132,8 @@
 | Infrastructure software | $22.7B | $27.0B | $21.5B | $5.8B | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
 | **Segment Sum** | $71.1B | $63.9B | $51.6B | $26.9B | x |
-| **Total Revenue** | - | $63.9B | $51.6B | $35.8B | $33.2B |
-| **Difference** | - | ✓ | ✓ | 24.9% | - |
+| **Total Revenue** | $106.5B | $63.9B | $51.6B | $35.8B | $33.2B |
+| **Difference** | 33.3% | ✓ | ✓ | 24.9% | - |
 
 ---
 
