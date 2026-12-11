@@ -1,6 +1,6 @@
 # Annual Product Segment Revenue
 
-> Last updated: 2026-12-10
+> Last updated: 2026-12-11
 > Data sources: FMP (annual segments), SEC EDGAR 10-K (ORCL/MU/WDC)
 > Coverage: 5 fiscal years
 > Format: Single table per company with segments as rows, years as columns
@@ -14,7 +14,7 @@
 | AAPL | Apple Inc. | FY2026 | iPhone | $254.1B | FMP |
 | AMD | Advanced Micro Devices, Inc. | FY2026 | Data Center | $21.0B | FMP |
 | AMZN | Amazon.com, Inc. | FY2025 | North America | $460.3B | FMP |
-| AVGO | Broadcom Inc. | FY2026 | Semiconductor solutions | $48.4B | SEC |
+| AVGO | Broadcom Inc. | FY2026 | Semiconductor solutions | $74.9B | SEC |
 | DELL | Dell Technologies Inc. | FY2027 | Infrastructure Solutions Group | $115.7B | SEC |
 | GOOGL | Alphabet Inc. | FY2026 | Google Services | $280.4B | FMP |
 | HPE | Hewlett Packard Enterprise Co. | FY2026 | Networking | $11.4B | SEC |
@@ -128,12 +128,12 @@
 
 | Segment | FY2026 | FY2025 | FY2024 | FY2023 | FY2022 |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| Semiconductor solutions | $48.4B | $36.9B | $30.1B | $21.1B | x |
-| Infrastructure software | $22.7B | $27.0B | $21.5B | $5.8B | x |
+| Semiconductor solutions | $74.9B | $36.9B | $30.1B | x | x |
+| Infrastructure software | $31.6B | $27.0B | $21.5B | x | x |
 |---------|-------:|-------:|-------:|-------:|-------:|
-| **Segment Sum** | $71.1B | $63.9B | $51.6B | $26.9B | x |
+| **Segment Sum** | $106.5B | $63.9B | $51.6B | x | x |
 | **Total Revenue** | $106.5B | $63.9B | $51.6B | $35.8B | $33.2B |
-| **Difference** | 33.3% | ✓ | ✓ | 24.9% | - |
+| **Difference** | ✓ | ✓ | ✓ | - | - |
 
 ---
 
