@@ -1,6 +1,6 @@
 # Quarterly Product Segment Revenue
 
-> Last updated: 2026-12-18
+> Last updated: 2026-12-19
 > Data source: SEC EDGAR 10-Q/10-K filings
 > Format: Columns show YYQn (e.g., 26Q1 = FY2026 Q1)
 > Legend: `-` = not yet released, `x` = released but not available
@@ -182,8 +182,8 @@
 | Automotive and Edge | - | - | - | $8.3B | $6.8B | $4.6B | $2.7B | $1.7B | $1.4B | x | x | x |
 |---------|------|------|------|------|------|------|------|------|------|------|------|------|
 | **Segment Sum** | - | - | - | $63.6B | $54.2B | $41.4B | $23.9B | $13.6B | $11.3B | x | x | x |
-| **Total Revenue** | - | - | - | - | - | $41.5B | $23.9B | $13.6B | $13.6B | $9.3B | $8.1B | $8.7B |
-| **Difference** | - | - | - | - | - | ✓ | ✓ | ✓ | 17% | - | - | - |
+| **Total Revenue** | - | - | - | $63.6B | - | $41.5B | $23.9B | $13.6B | $13.6B | $9.3B | $8.1B | $8.7B |
+| **Difference** | - | - | - | ✓ | - | ✓ | ✓ | ✓ | 17% | - | - | - |
 
 ---
 
