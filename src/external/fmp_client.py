@@ -269,8 +269,22 @@ class FMPClient:
             return None
 
 
+def load_central_secrets() -> None:
+    """On hosts with Secret-Deck, put this repository's bundle values in os.environ."""
+    import sys
+
+    tool = "/app/projects/Secret-Deck/scripts"
+    if not os.path.isfile(os.path.join(tool, "secret_loader.py")):
+        return
+    sys.path.insert(0, tool)
+    from secret_loader import load_from_secret
+
+    load_from_secret()
+
+
 def load_api_key() -> str:
     """Load API key from .env or environment."""
+    load_central_secrets()
     # Try .env file first
     env_path = os.path.join(os.getcwd(), ".env")
     if os.path.exists(env_path):

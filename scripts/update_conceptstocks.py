@@ -136,6 +136,19 @@ FIELDNAMES = {
 }
 
 
+def load_central_secrets() -> None:
+    """On hosts with Secret-Deck, put this repository's bundle values in os.environ."""
+    import sys
+
+    tool = "/app/projects/Secret-Deck/scripts"
+    if not os.path.isfile(os.path.join(tool, "secret_loader.py")):
+        return
+    sys.path.insert(0, tool)
+    from secret_loader import load_from_secret
+
+    load_from_secret()
+
+
 def load_env(path: str) -> Dict[str, str]:
     env = {}
     if not os.path.exists(path):
@@ -916,6 +929,7 @@ def main() -> int:
         sync_concepts(args.out_dir)
         return 0
 
+    load_central_secrets()
     env = load_env(os.path.join(os.getcwd(), ".env"))
     api_key = env.get("ALPHAVANTAGE_API_KEY") or os.environ.get("ALPHAVANTAGE_API_KEY")
     needs_alpha_key = args.provider == "alphavantage" or args.verify_against_alphavantage

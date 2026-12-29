@@ -84,6 +84,19 @@ CONCEPT_FALLBACKS: Dict[str, Dict[str, str]] = {
 }
 
 
+def load_central_secrets() -> None:
+    """On hosts with Secret-Deck, put this repository's bundle values in os.environ."""
+    import sys
+
+    tool = "/app/projects/Secret-Deck/scripts"
+    if not os.path.isfile(os.path.join(tool, "secret_loader.py")):
+        return
+    sys.path.insert(0, tool)
+    from secret_loader import load_from_secret
+
+    load_from_secret()
+
+
 def load_env_file(path: str) -> Dict[str, str]:
     env: Dict[str, str] = {}
     if not os.path.exists(path):
@@ -401,6 +414,7 @@ def refresh_readme_if_needed(out_dir: str, concept_cols: List[str]) -> None:
 def main() -> int:
     args = parse_args()
 
+    load_central_secrets()
     # Inject .env values into os.environ so llm library can pick them up
     # (also covers GEMINI_API_KEY_1..19 for multi-key rotation)
     env_file_values = load_env_file(os.path.join(os.getcwd(), ".env"))
