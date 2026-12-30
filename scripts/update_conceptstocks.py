@@ -6,6 +6,7 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 import time
 import urllib.request
 from typing import Dict, List, Optional, Tuple
@@ -140,7 +141,8 @@ def load_central_secrets() -> None:
     """On hosts with Secret-Deck, put this repository's bundle values in os.environ."""
     import sys
 
-    tool = "/app/projects/Secret-Deck/scripts"
+    tool = next((str(p / "Secret-Deck" / "scripts") for p in [*Path(__file__).resolve().parents, Path("/app/projects")]
+                 if (p / "Secret-Deck" / "scripts").is_dir()), "")
     if not os.path.isfile(os.path.join(tool, "secret_loader.py")):
         return
     sys.path.insert(0, tool)

@@ -204,8 +204,10 @@ class AlphaVantageClient:
 def load_central_secrets() -> None:
     """On hosts with Secret-Deck, put this repository's bundle values in os.environ."""
     import sys
+    from pathlib import Path
 
-    tool = "/app/projects/Secret-Deck/scripts"
+    tool = next((str(p / "Secret-Deck" / "scripts") for p in [*Path(__file__).resolve().parents, Path("/app/projects")]
+                 if (p / "Secret-Deck" / "scripts").is_dir()), "")
     if not os.path.isfile(os.path.join(tool, "secret_loader.py")):
         return
     sys.path.insert(0, tool)
